@@ -7,7 +7,7 @@
 3. Player enters the door, where they are ambushed by **1 ranged enemy (zombie)**. The player cannot defeat the enemy now, so they must run past it, go around the obstacle, and escape the room.
 4. Player comes across some more water, but this time with **2 swarmer enemies (rotfish)**. These should be easily picked off. Then they swim under the fence to the next part of the hallway.
 5. Player comes across more water, but the amount of **swarmer enemies (rotfish) has increased to 3**. The difficulty is starting to ramp up.
-6. The next door is locked, but there is a hole in the wall leading outside to the arm of the statue. The player will pick up a **super nailgun** there.
+6. The next door is locked, but there is a hole in the wall leading outside to the arm of the statue. The player will pick up a **super shotgun** there.
 7. The player returns to **Floor 2 (Halls of Air)**, and can now unlock the doors leading out to the rest of **Floor 2 (Halls of Air)**, as well as a locked door on **Floor 1 (Worship Room of Earth)**. They can then advance up to **Floor 3 (Halls of Fire)**.
 8. There is a **secret** on **Floor 3 (Halls of Fire)** where the player can jump down to the other arm of the statue. They will then be able to enter into **Floor 2 (Halls of Air)** and go back down to **Floor 1 (Worship Room of Earth)**.
 # Floor 3 (Halls of Fire) Walkthrough

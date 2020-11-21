@@ -1,3 +1,4 @@
+# Data
 1. How many Quake units tall and wide is your player? **56 units tall, 32 units wide**
 1. How many Quake units for your narrowest path you want to use? **32 units**
 1. How wide is the standard path? **128 units**
@@ -12,3 +13,7 @@
 1. How tall are ceilings in a confined hallway / small room? **60 units**
 1. How long is a short hallway / small room? **192 units**
 1. How long is a long hallway / big room? **616 units / 488 units**
+# Video Showcase
+[![Metrics Test Level Showcase](https://user-images.githubusercontent.com/55261891/99861773-e68e4080-2b5c-11eb-8f39-5e7279bae337.png)](https://youtu.be/bJ7HyMD0TUg)
+Click the video thumbnail to play.
+This video showcases the metrics in action in a test level.

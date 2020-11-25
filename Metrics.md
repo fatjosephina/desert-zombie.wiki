@@ -12,7 +12,7 @@
 1. How tall are ceilings in a basic hallway / room? **144 units**
 1. How tall are ceilings in a confined hallway / small room? **60 units**
 1. How long is a short hallway / small room? **192 units**
-1. How long is a long hallway / big room? **616 units / 488 units**
+1. How long is a long hallway / big room? **640 units / 512 units**
 # Video Showcase
 [![Metrics Test Level Showcase](https://user-images.githubusercontent.com/55261891/99861773-e68e4080-2b5c-11eb-8f39-5e7279bae337.png)](https://youtu.be/bJ7HyMD0TUg)
 Click the video thumbnail to play.

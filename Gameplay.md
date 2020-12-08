@@ -6,4 +6,6 @@ One aspect which I added to the level this time around was making the level end 
 ![desertzombieGameplaySceenshot2](https://user-images.githubusercontent.com/55261891/101467226-aa523280-3907-11eb-8a07-1c6afb57320b.png)
 This part of the level had me stumped for a while. I was having some issues with opening the coffin doors, but a combination of continuous playtesting and tweaking different affected entities (the enemies, the coffin doors, and the triggers) solved the problem.
 # Video
-![desertzombieGameplayWalkthroughScreenshot](https://user-images.githubusercontent.com/55261891/101468019-b8ed1980-3908-11eb-8390-4be660d9432f.png)
+[![Gameplay Showcase](https://user-images.githubusercontent.com/55261891/101468019-b8ed1980-3908-11eb-8390-4be660d9432f.png)](https://youtu.be/32wHPgfODhw)
+Click the video thumbnail to play.
+This video showcases the gameplay and architectural details in action and delves deeper into the design process.

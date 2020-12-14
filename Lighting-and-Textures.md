@@ -1,0 +1,3 @@
+# Process
+To texture my map, I created a themed .wad texture file around my map theme. Lighting and textures were the final step after the greybox and gameplay was sorted out. Textures came first, to iron out the overall look of the map, and then I proceeded to do lighting. I used some lighting tips from dumptruck_ds' advanced lighting series for Trenchbroom. One technique I used was adding a sun to my map, since most of it is outdoors. However, some parts of the "desert ruins" area of my map are a bit too bright. I used the lights to frame many things throughout my level, such as the intended path, secrets, and "grenade funnels," which are a central element to my level.
+# Screenshots

@@ -8,7 +8,7 @@ In order to gauge the level of player's enjoyment for the map and iterate on the
 ![graph](https://user-images.githubusercontent.com/55261891/102542983-3981e780-4078-11eb-9522-8aeef691a16f.jpg)
 # Playtest 1 Takeaways
 * Add more combat
-* Add more shortcuts (layout was confusing at times)
+* Add more shortcuts (layout was confusing at times) (largest priority, as multiple players noted this)
 * The map already has a good level of engagement
 # Playtest 2: 12/17/2020
 ![graph (1)](https://user-images.githubusercontent.com/55261891/102543346-c5940f00-4078-11eb-8089-10aa8f937730.jpg)

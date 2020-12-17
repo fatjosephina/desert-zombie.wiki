@@ -6,7 +6,7 @@ In order to gauge the level of player's enjoyment for the map and iterate on the
 1. Engagement - The level is creative, interesting, and or fun. You don't want to quit before finishing. You would share the level with a friend.
 # Playtest 1: 12/10/2020
 ![graph](https://user-images.githubusercontent.com/55261891/102542983-3981e780-4078-11eb-9522-8aeef691a16f.jpg)
-* Players overall enjoyed the level. Most of the players noted that the level immediately had a cool appearance. Sometimes players would get lost and noted that the level could be confusing. One player said that it would be fun if there was more combat. In response, I decided to add another shortcut as well as a final combat section at the end.
+* Players overall enjoyed the level. Most of the players noted that the level immediately had a cool appearance. Sometimes players would get lost and noted that the level could be confusing. One player said that it would be fun if there was more combat. In response, I will add another shortcut as well as a final combat section at the end.
 # Playtest 1 Takeaways
 * Add more combat
 * Add more shortcuts (layout was confusing at times) (largest priority, as multiple players noted this)

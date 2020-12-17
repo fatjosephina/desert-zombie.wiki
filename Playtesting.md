@@ -5,4 +5,9 @@ In order to gauge the level of player's enjoyment for the map and iterate on the
 1. Immersion - The level has a coherent theme and or narrative. Geometry, props, lighting and texture work support the theme. Scripted events and enemy behavior support immersion.
 1. Engagement - The level is creative, interesting, and or fun. You don't want to quit before finishing. You would share the level with a friend.
 # Playtest 1: 12/10/2020
+![graph](https://user-images.githubusercontent.com/55261891/102542983-3981e780-4078-11eb-9522-8aeef691a16f.jpg)
+# Playtest 1 Takeaways
+* Add more combat
+* Add more shortcuts (layout was confusing at times)
+* The map already has a good level of engagement
 # Playtest 2: 12/17/2020

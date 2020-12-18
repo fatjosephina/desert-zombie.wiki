@@ -1,2 +1,5 @@
 # Summary
 While creating this map, the design underwent many changes. Due to time constraints, the vision was changed from exploring a giant statue to exploring a traditional temple, and with each iteration I ended up adding more shortcuts for players to use to avoid backtracking. When creating this map, I wanted to make something unique and that would be fun to explore while still staying true to Quake gameplay. I think that I succeeded on that vision. Overall, my map was well received, but there are still a few bumps that could be ironed out. In the end, I created a map with many landmarks and interesting regions for a curious player to replay again and again to discover every secret and experiment with the different ways to play the level.
+# Walkthrough Video
+![SokushinbutsuFinalWalkthroughScreenshot](https://user-images.githubusercontent.com/55261891/102581238-c1daa980-40c5-11eb-871c-7dcbe150c860.png)
+https://youtu.be/XFfaoTMtbxk

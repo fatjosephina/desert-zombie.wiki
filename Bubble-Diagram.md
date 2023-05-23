@@ -1,1 +1,2 @@
-![SokushinbutsuBubbleDiagram](https://user-images.githubusercontent.com/55261891/98325590-c71be300-1fb4-11eb-9665-b99dc5a530dd.png)
+![SokushinbutsuBubbleDiagram](https://github.com/fatjosephina/desert-zombie/assets/55261891/778fb9be-6a70-4154-9027-72c108b62859)
+
